@@ -25,7 +25,11 @@ Building scalable web applications and AI-powered solutions focused on real-worl
 - 🏆 Hackathon Winner & Technical Community Leader
 
 ---
+# 🧠 LeetCode Stats
 
+[![LeetCode Stats](https://leetcard.jacoblin.cool/imalex1505?theme=dark&font=Noto%20Sans%20Carian)](https://leetcode.com/u/imalex1505/)
+
+</div>
 # 🛠️ Technical Skills
 
 <p align="center">
