@@ -27,7 +27,7 @@ Building scalable web applications and AI-powered solutions focused on real-worl
 ---
 # 🧠 LeetCode Stats
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/imalex1505?theme=dark&font=Noto%20Sans%20Carian)](https://leetcode.com/u/imalex1505/)
+![LeetCode Stats](https://leetcard.jacoblin.cool/alex_lc_1505?theme=dark&font=Aldrich)
 
 </div>
 # 🛠️ Technical Skills
